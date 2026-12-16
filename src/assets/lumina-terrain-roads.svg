@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" width="1000" height="660">
+  <defs>
+    <pattern id="ruralGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.6" />
+    </pattern>
+  </defs>
+
+  <!-- Landlocked Basin Surroundings (No Coastline) -->
+  <rect width="1000" height="660" fill="#F4F7FA" />
+  <rect width="1000" height="660" fill="url(#ruralGrid)" opacity="0.5" />
+
+  <!-- Topographic Upland Contours (North to South elevation slope) -->
+  <path d="M 35,85 Q 250,45 500,55 T 965,80" fill="none" stroke="#DCE5F0" stroke-width="1.5" stroke-dasharray="6 4" />
+  <path d="M 45,190 Q 300,170 540,185 T 955,175" fill="none" stroke="#DCE5F0" stroke-width="1.2" stroke-dasharray="6 4" />
+  <path d="M 55,395 Q 320,415 560,400 T 945,388" fill="none" stroke="#DCE5F0" stroke-width="1.2" stroke-dasharray="6 4" />
+
+  <!-- Urban Land Parcels inside Municipal Boundary -->
+  <polygon points="140,70 840,70 860,210 895,395 875,605 390,595 120,580 100,400 95,200" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2" />
+
+  <!-- Subtle Zoning Tints (Residential, Commercial, Civic, Wetlands) -->
+  <!-- Z1 Northgate Residential/Campus -->
+  <polygon points="140,70 840,70 860,210 530,225 130,200" fill="#F8FAFC" />
+  <!-- Z2 Westbrook Residential -->
+  <polygon points="95,200 530,225 490,415 100,400" fill="#F6FBF8" />
+  <!-- Z3 Market Quarter Dense Commercial -->
+  <polygon points="530,225 860,210 895,395 490,415" fill="#F8F9FC" />
+  <!-- Z4 Central Basin Transit/Civic Core -->
+  <polygon points="330,408 665,405 640,525 350,530" fill="#F3F6FA" />
+  <!-- Z5 Millpond Mixed Industrial/Residential -->
+  <polygon points="100,400 330,408 350,530 390,595 120,580" fill="#F7F8FA" />
+  <!-- Z6 Southmeadow Retention Parkland -->
+  <polygon points="350,530 640,525 665,405 895,395 875,605 390,595" fill="#F2F9F6" />
+
+  <!-- Internal Water Bodies (Landlocked Lakes, Ponds, Canal) -->
+  <!-- North Reservoir (Z1) -->
+  <path d="M 650,104 C 685,96 730,105 740,126 C 745,142 708,150 668,146 C 642,143 632,118 650,104 Z" fill="#BFDBFE" stroke="#60A5FA" stroke-width="1.5" />
+  <!-- Westbrook Pond (Z2) -->
+  <path d="M 190,295 C 228,274 290,280 308,312 C 320,336 278,364 222,356 C 178,350 165,314 190,295 Z" fill="#BFDBFE" stroke="#60A5FA" stroke-width="1.5" />
+  <!-- Millpond Canal (Z5) -->
+  <path d="M 140,470 C 205,478 275,492 330,520 L 320,535 C 266,506 198,494 135,484 Z" fill="#BFDBFE" stroke="#60A5FA" stroke-width="1.2" />
+  <!-- Southmeadow Retention Lake (Z6) -->
+  <path d="M 632,495 C 685,468 776,472 805,512 C 824,538 790,572 715,574 C 642,576 600,532 632,495 Z" fill="#BFDBFE" stroke="#60A5FA" stroke-width="1.5" />
+  <!-- Municipal Outfall Channel extending south from Lake -->
+  <path d="M 762,566 L 788,635" fill="none" stroke="#60A5FA" stroke-width="8" stroke-linecap="round" />
+  <path d="M 762,566 L 788,635" fill="none" stroke="#DBEAFE" stroke-width="4" stroke-linecap="round" />
+
+  <!-- Secondary Urban Street Grid -->
+  <g stroke="#E2E8F0" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Z1 Secondary Streets -->
+    <line x1="175" y1="115" x2="615" y2="115" />
+    <line x1="175" y1="158" x2="810" y2="158" />
+    <line x1="255" y1="80" x2="255" y2="205" />
+    <line x1="405" y1="80" x2="405" y2="215" />
+    <line x1="590" y1="80" x2="590" y2="220" />
+    <line x1="765" y1="80" x2="765" y2="210" />
+
+    <!-- Z2 Secondary Streets -->
+    <line x1="130" y1="252" x2="500" y2="262" />
+    <line x1="335" y1="322" x2="495" y2="322" />
+    <line x1="135" y1="365" x2="485" y2="375" />
+    <line x1="170" y1="215" x2="170" y2="395" />
+    <line x1="355" y1="220" x2="355" y2="402" />
+    <line x1="442" y1="222" x2="442" y2="405" />
+
+    <!-- Z3 Secondary Streets -->
+    <line x1="525" y1="262" x2="855" y2="250" />
+    <line x1="515" y1="312" x2="868" y2="305" />
+    <line x1="505" y1="360" x2="878" y2="352" />
+    <line x1="595" y1="222" x2="595" y2="406" />
+    <line x1="755" y1="216" x2="755" y2="398" />
+    <line x1="820" y1="214" x2="820" y2="395" />
+
+    <!-- Z4 Secondary Streets -->
+    <line x1="365" y1="446" x2="642" y2="444" />
+    <line x1="360" y1="490" x2="635" y2="488" />
+    <line x1="418" y1="408" x2="418" y2="525" />
+    <line x1="572" y1="406" x2="572" y2="522" />
+
+    <!-- Z5 Secondary Streets -->
+    <line x1="125" y1="440" x2="325" y2="445" />
+    <line x1="138" y1="538" x2="345" y2="544" />
+    <line x1="205" y1="405" x2="205" y2="575" />
+    <line x1="282" y1="407" x2="282" y2="582" />
+
+    <!-- Z6 Trails & Access Roads -->
+    <line x1="435" y1="558" x2="605" y2="558" />
+    <line x1="705" y1="405" x2="705" y2="475" />
+    <line x1="825" y1="402" x2="825" y2="565" />
+  </g>
+
+  <!-- Primary Arterial Roads (Casing + Roadway) -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Casing -->
+    <g stroke="#CBD5E1" stroke-width="10">
+      <path d="M 135,200 L 530,225 L 860,210" />
+      <path d="M 105,400 L 495,412 L 892,395" />
+      <path d="M 350,530 L 640,525" />
+      <path d="M 512,72 L 495,412 L 495,595" />
+      <path d="M 278,72 L 268,265 L 348,408 L 352,585" />
+      <path d="M 678,150 L 675,405 L 640,525 L 615,596" />
+    </g>
+    <!-- Road surface -->
+    <g stroke="#FFFFFF" stroke-width="6.5">
+      <path d="M 135,200 L 530,225 L 860,210" />
+      <path d="M 105,400 L 495,412 L 892,395" />
+      <path d="M 350,530 L 640,525" />
+      <path d="M 512,72 L 495,412 L 495,595" />
+      <path d="M 278,72 L 268,265 L 348,408 L 352,585" />
+      <path d="M 678,150 L 675,405 L 640,525 L 615,596" />
+    </g>
+    <!-- Major Intersections / Roundabouts -->
+    <circle cx="530" cy="225" r="8" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2" />
+    <circle cx="495" cy="412" r="9" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2" />
+    <circle cx="348" cy="408" r="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2" />
+    <circle cx="675" cy="405" r="7" fill="#FFFFFF" stroke="#94A3B8" stroke-width="2" />
+  </g>
+
+  <!-- Urban Transit Rail Corridor (Westbrook Station -> Central Station -> East) -->
+  <path d="M 102,348 L 220,352 L 495,464 L 886,336" fill="none" stroke="#94A3B8" stroke-width="2" stroke-dasharray="5 5" />
+
+  <!-- Subtle Landlocked Perimeter Compass & Elevation Labels -->
+  <text x="48" y="34" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#64748B" letter-spacing="0.06em">NORTHERN UPLANDS (142 m)</text>
+  <text x="720" y="646" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#475569">TERMINAL STORMWATER OUTFALL (88 m)</text>
+</svg>
